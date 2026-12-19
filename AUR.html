@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AUR</title>
+    <link rel="shortcut icon" href="imagens/Arch_Linux__Crystal__icon.svg.webp" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="pagina-aur">
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="logo">
+                <img src="./imagens/archlogo.svg" width="200" alt="Arch Linux">
+            </a>
+        </div>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="pacotes.html">Pacotes</a>
+            <a href="fóruns.html">Fóruns</a>
+            <a href="wiki.html">Wiki</a>
+            <a href="#">GitLab</a>
+            <a href="#">Segurança</a>
+            <a href="AUR.html" class="ativo" aria-current="page">AUR</a>
+            <a href="#">Baixar</a>
+        </nav>
+
+    </header>
+
+
+    <!-- MENU DO AUR -->
+    <div class="menu-aur">
+
+        <span>
+            <a href="#">Página inicial da AUR</a>
+            <a href="#">Pacotes</a>
+            <a href="#">Cadastre-se</a>
+            <a href="#">Login</a>
+        </span>
+
+        <form action="#">
+
+            <select name="setlang" aria-label="Idioma">
+                <option value="pt_BR" selected>Português (Brasil)</option>
+            </select>
+
+            <button type="button">Ir</button>
+
+        </form>
+
+    </div>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="layout-aur">
+
+
+        <!-- CONTEÚDO -->
+        <article>
+
+            <!-- INTRODUÇÃO -->
+            <div class="painel-aur introducao-aur">
+
+                <h1>Página inicial da AUR</h1>
+
+                <p>
+                    Bem-vindo ao AUR! Leia as
+                    <a href="#">Diretrizes do Usuário do AUR</a>
+                    para mais informações e as
+                    <a href="#">Diretrizes de Submissão do AUR</a>
+                    se você quiser contribuir com um PKGBUILD.
+                    Os PKGBUILDs contribuídos <b>devem</b> estar em conformidade
+                    com os <a href="#">Padrões de Empacotamento do Arch</a>,
+                    caso contrário, serão excluídos!
+                    Lembre-se de votar nos seus pacotes favoritos!
+                    Alguns pacotes podem ser fornecidos como binários em [extra].
+                </p>
+
+                <p>
+                    <b>
+                        AVISO LEGAL: Os pacotes AUR são conteúdo produzido pelo usuário.
+                        Qualquer uso dos arquivos fornecidos é por sua conta e risco.
+                    </b>
+                </p>
+
+                <div class="saiba-mais-aur">
+                    <a href="#">Saiba mais...</a>
+                </div>
+
+            </div>
+
+
+            <!-- SUPORTE -->
+            <h2 class="titulo-suporte">Suporte</h2>
+
+
+            <!-- SOLICITAÇÕES DE PACOTES -->
+            <h3>Solicitações de Pacotes</h3>
+
+            <p>
+                Existem quatro tipos de solicitações que podem ser registradas
+                na caixa <i>Ações do Pacote</i>, na página de detalhes do pacote:
+            </p>
+
+            <ul>
+
+                <li>
+                    <i>Solicitação de pacote órfão</i>:
+                    Solicita que um pacote seja desvinculado de sua propriedade,
+                    por exemplo, quando o mantenedor está inativo e o pacote
+                    foi sinalizado como desatualizado há muito tempo.
+                </li>
+
+                <li>
+                    <i>Solicitação de Exclusão</i>:
+                    Solicita a remoção de um pacote do Repositório de Usuários
+                    do Arch. Por favor, não utilize este recurso se o pacote
+                    estiver com problemas e puder ser corrigido facilmente;
+                    em vez disso, entre em contato com o mantenedor e registre
+                    uma solicitação de pacote órfão, se necessário.
+                </li>
+
+                <li>
+                    <i>Solicitação de mesclagem</i>:
+                    Solicita que um pacote seja mesclado em outro;
+                    pode ser usada quando um pacote precisa ser renomeado
+                    ou substituído por um pacote dividido.
+                </li>
+
+                <li>
+                    <i>Solicitação de Adoção</i>:
+                    Solicita a manutenção de um pacote órfão.
+                    Este tipo de solicitação foi adicionado recentemente
+                    para combater o ataque persistente de pacotes órfãos no AUR.
+                </li>
+
+            </ul>
+
+            <p>
+                Se você deseja discutir uma solicitação, pode usar a lista
+                de discussão <a href="#">aur-requests</a>.
+                No entanto, por favor, não use essa lista para enviar solicitações.
+            </p>
+
+
+            <!-- ENVIO DE PACOTES -->
+            <h3>Envio de Pacotes</h3>
+
+            <p>
+                Agora é possível usar o Git via SSH para enviar pacotes ao AUR.
+                Consulte a seção <a href="#">Envio de pacotes</a> da página
+                do Arch User Repository na ArchWiki para obter mais detalhes.
+            </p>
+
+            <p>
+                Consulte as impressões digitais SSH diretamente na documentação oficial do AUR.
+            </p>
+
+            <p>
+                <a href="#">Ver impressões digitais SSH no AUR oficial</a>.
+            </p>
+
+
+            <!-- DISCUSSÃO -->
+            <h3>Discussão</h3>
+
+            <p>
+                Para conversar sobre o repositório AUR, use a lista
+                <a href="#">aur-general</a>.
+                Assuntos sobre desenvolvimento da interface podem ser
+                discutidos na lista <a href="#">aur-dev</a>.
+            </p>
+
+
+            <!-- RELATO DE ERROS -->
+            <h3>Relato de erros</h3>
+
+            <p>
+                Problemas na interface do AUR podem ser relatados no
+                <a href="#">rastreador de problemas</a>.
+                Para erros em pacotes, entre em contato com o mantenedor.
+            </p>
+
+        </article>
+
+
+        <!-- BARRA LATERAL -->
+        <aside>
+
+
+            <!-- PESQUISA DE PACOTES -->
+            <form class="pesquisa-aur" action="#" method="get">
+
+                <label for="busca-aur">Pesquisa de Pacotes:</label>
+
+                <input
+                    aria-label="Pesquisa de Pacotes"
+                    name="K"
+                    type="search"
+                    id="busca-aur"
+                    required="required"
+                >
+
+            </form>
+
+
+            <!-- ATUALIZAÇÕES RECENTES -->
+            <div class="painel-aur atualizacoes-aur">
+
+                <h2>
+                    Atualizações recentes
+                    <a href="#">( mais )</a>
+                </h2>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="nextcloud-app-files-antivirus 6.5.1-1">
+                        nextcloud-app-files-antivirus 6.5.1-1
+                    </a>
+                    <span>18/12/2026 20:00 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="firefox-nightly-i18n-ia 164.0a1.20261218.095847-1">
+                        firefox-nightly-i18n-ia 164.0a1.20261218.095847-1
+                    </a>
+                    <span>18/12/2026 20:00 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="riscv64-gnu-toolchain-musl-bin 2026.12.18-1">
+                        riscv64-gnu-toolchain-musl-bin 2026.12.18-1
+                    </a>
+                    <span>18/12/2026 20:00 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="firefox-nightly-i18n-hy-am 164.0a1.20261218.095847-1">
+                        firefox-nightly-i18n-hy-am 164.0a1.20261218.095847-1
+                    </a>
+                    <span>18/12/2026 19:59 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="firefox-nightly-i18n-hu 164.0a1.20261218.095847-1">
+                        firefox-nightly-i18n-hu 164.0a1.20261218.095847-1
+                    </a>
+                    <span>18/12/2026 19:59 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="firefox-nightly-i18n-hsb 164.0a1.20261218.095847-1">
+                        firefox-nightly-i18n-hsb 164.0a1.20261218.095847-1
+                    </a>
+                    <span>18/12/2026 19:58 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="firefox-nightly-i18n-hr 164.0a1.20261218.095847-1">
+                        firefox-nightly-i18n-hr 164.0a1.20261218.095847-1
+                    </a>
+                    <span>18/12/2026 19:58 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="firefox-nightly-i18n-hi-in 164.0a1.20261218.095847-1">
+                        firefox-nightly-i18n-hi-in 164.0a1.20261218.095847-1
+                    </a>
+                    <span>18/12/2026 19:58 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="firefox-nightly-i18n-he 164.0a1.20261218.095847-1">
+                        firefox-nightly-i18n-he 164.0a1.20261218.095847-1
+                    </a>
+                    <span>18/12/2026 19:58 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="chirp-next-bin 1:20261218-1">
+                        chirp-next-bin 1:20261218-1
+                    </a>
+                    <span>18/12/2026 19:57 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="chirp-next 1:20261218-1">
+                        chirp-next 1:20261218-1
+                    </a>
+                    <span>18/12/2026 19:57 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="firefox-nightly-i18n-gu-in 164.0a1.20261218.095847-1">
+                        firefox-nightly-i18n-gu-in 164.0a1.20261218.095847-1
+                    </a>
+                    <span>18/12/2026 19:57 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="riscv64-gnu-toolchain-glibc-llvm-bin 2026.12.18-1">
+                        riscv64-gnu-toolchain-glibc-llvm-bin 2026.12.18-1
+                    </a>
+                    <span>18/12/2026 19:57 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="firefox-nightly-i18n-gn 164.0a1.20261218.095847-1">
+                        firefox-nightly-i18n-gn 164.0a1.20261218.095847-1
+                    </a>
+                    <span>18/12/2026 19:57 (UTC)</span>
+                </div>
+
+                <div class="atualizacao-aur">
+                    <a href="#" title="firefox-nightly-i18n-gl 164.0a1.20261218.095847-1">
+                        firefox-nightly-i18n-gl 164.0a1.20261218.095847-1
+                    </a>
+                    <span>18/12/2026 19:56 (UTC)</span>
+                </div>
+
+            </div>
+
+
+            <!-- ESTATÍSTICAS -->
+            <div class="painel-aur estatisticas-aur">
+
+                <h2>Estatísticas</h2>
+
+                <div>
+                    <span>Pacotes</span>
+                    <span>122701</span>
+                </div>
+
+                <div>
+                    <span>Pacotes órfãos</span>
+                    <span>14332</span>
+                </div>
+
+                <div>
+                    <span>Pacotes adicionados nos últimos 7 dias</span>
+                    <span>273</span>
+                </div>
+
+                <div>
+                    <span>Pacotes atualizados nos últimos 7 dias</span>
+                    <span>6510</span>
+                </div>
+
+                <div>
+                    <span>Pacotes atualizados no último ano</span>
+                    <span>47560</span>
+                </div>
+
+                <div>
+                    <span>Pacotes nunca atualizados</span>
+                    <span>27782</span>
+                </div>
+
+                <div>
+                    <span>Usuários Registrados</span>
+                    <span>148013</span>
+                </div>
+
+                <div>
+                    <span>Mantenedores de Pacotes</span>
+                    <span>69</span>
+                </div>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</body>
+</html>

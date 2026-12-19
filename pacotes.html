@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pacotes</title>
+    <link rel="shortcut icon" href="imagens/Arch_Linux__Crystal__icon.svg.webp" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+           <img src="./imagens/archlogo.svg" width="200">
+        </div>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="pacotes.html"class="ativo">Pacotes</a>
+            <a href="fóruns.html">Fóruns</a>
+            <a href="wiki.html">Wiki</a>
+            <a href="#">GitLab</a>
+            <a href="#">Segurança</a>
+            <a href="AUR.html">AUR</a>
+            <a href="#">Baixar</a>
+        </nav>
+    </header>
+
+     <!-- CONTEÚDO -->
+    <main class="pagina-pacotes">
+
+        <!-- PESQUISA -->
+        <section class="formulario-pacotes">
+
+            <h2>Pesquisa de Pacotes</h2>
+
+            <form class="form-pesquisa">
+
+                <div class="campo">
+                    <label for="arco">Arco</label>
+                    <select id="arco" multiple>
+                        <option>qualquer</option>
+                        <option selected>x86_64</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="repositorio">Repositório</label>
+                    <select id="repositorio" multiple>
+                        <option selected>Núcleo</option>
+                        <option>Testes principais</option>
+                        <option>Extra</option>
+                        <option>Testes extras</option>
+                        <option>Multilib</option>
+                    </select>
+                </div>
+
+                <div class="campo campo-palavras">
+                    <label for="palavras">Palavras-chave</label>
+                    <input type="text" id="palavras">
+                </div>
+
+                <div class="campo campo-mantenedor">
+                    <label for="mantenedor">Mantenedor</label>
+                    <select id="mantenedor">
+                        <option>Todos</option>
+                        <option>Desenvolvedores</option>
+                        <option>Comunidade</option>
+                    </select>
+                </div>
+
+                <div class="campo campo-sinalizado">
+                    <label for="sinalizado">Sinalizado</label>
+                    <select id="sinalizado">
+                        <option>Todos</option>
+                        <option>Sim</option>
+                        <option>Não</option>
+                    </select>
+                </div>
+
+                <button type="button">
+                    Pesquisar
+                </button>
+
+            </form>
+        </section>
+
+        <!-- RESULTADOS -->
+        <section class="resultados-pacotes">
+
+            <div class="informacoes-resultados">
+                <span id="contador">
+                    Foram encontrados 16.088 pacotes correspondentes.
+                    Página 1 de 161.
+                </span>
+
+                <div class="paginacao">
+                    <a href="#"> &lt; Anterior </a>
+                    <a href="#">Próximo &gt;</a>
+                </div>
+            </div>
+
+            <div class="tabela-container">
+
+                <table class="tabela-pacotes">
+
+                    <thead>
+                        <tr>
+                            <th>Arco</th>
+                            <th>Repositório</th>
+                            <th>Nome</th>
+                            <th>Versão</th>
+                            <th>Descrição</th>
+                            <th>Última atualização</th>
+                            <th>Data da Bandeira</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="lista-pacotes">
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">0ad</a></td>
+                            <td>0.28.0-5</td>
+                            <td>Jogo de estratégia em tempo real multiplataforma, em 3D e baseado em fatos históricos.</td>
+                            <td>16/12/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>qualquer</td>
+                            <td>Extra</td>
+                            <td><a href="#">0ad-data</a></td>
+                            <td>0.28.0-1</td>
+                            <td>Jogo de estratégia em tempo real, 3D e baseado em fatos históricos (arquivos de dados)</td>
+                            <td>21/02/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">389-ds-base</a></td>
+                            <td>3.4.2-1</td>
+                            <td>389 Servidor de diretório (base)</td>
+                            <td>17/12/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">3cpio</a></td>
+                            <td class="versao-antiga">0.14.0-2</td>
+                            <td>Gerencie arquivos cpio do initramfs do kernel Linux escritos em Rust.</td>
+                            <td>15/02/2026</td>
+                            <td>28/11/2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">4ti2</a></td>
+                            <td>1.6.16-1</td>
+                            <td>Um pacote de software para problemas algébricos, geométricos e combinatórios em espaços lineares.</td>
+                            <td>08/11/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">6túnel</a></td>
+                            <td>0,14-1</td>
+                            <td>Túneis para conexões IPv6 em aplicações somente IPv4</td>
+                            <td>03/03/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">7zip</a></td>
+                            <td>26.06-1</td>
+                            <td>Arquivador de arquivos para compressão extremamente alta.</td>
+                            <td>08/11/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">9base</a></td>
+                            <td>6-9</td>
+                            <td>Adaptação de várias ferramentas originais do Plan9 para Unix.</td>
+                            <td>06/09/2024</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">a2jmidid</a></td>
+                            <td>9-6</td>
+                            <td>Um daemon para expor aplicações sequenciadoras ALSA legadas no sistema JACK MIDI.</td>
+                            <td>25/08/2025</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">a2ps</a></td>
+                            <td>4.15.8-1</td>
+                            <td>Um filtro Any para PostScript</td>
+                            <td>05/12/2025</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">a52dec</a></td>
+                            <td>0.8.0-3</td>
+                            <td>Biblioteca para decodificação de fluxos de áudio ATSC A/52 (AC-3)</td>
+                            <td>2026-03-20</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">aalib</a></td>
+                            <td>1.4rc5-19</td>
+                            <td>biblioteca gráfica de arte ASCII</td>
+                            <td>04/08/2025</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">aarch64-linux-gnu-binutils</a></td>
+                            <td>2.47-1</td>
+                            <td>Um conjunto de programas para montar e manipular arquivos binários e objetos para o alvo ARM64.</td>
+                            <td>30/07/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">aarch64-linux-gnu-gcc</a></td>
+                            <td>16.2.0-1</td>
+                            <td>A Coleção de Compiladores GNU - compilador cruzado para o alvo ARM64</td>
+                            <td>16/10/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">aarch64-linux-gnu-gdb</a></td>
+                            <td class="versao-antiga">17.2-1</td>
+                            <td>O depurador GNU para o alvo ARM64</td>
+                            <td>14/06/2026</td>
+                            <td>25/09/2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>qualquer</td>
+                            <td>Extra</td>
+                            <td><a href="#">aarch64-linux-gnu-glibc</a></td>
+                            <td>2.44-1</td>
+                            <td>Biblioteca GNU C para alvo ARM64</td>
+                            <td>25/07/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>qualquer</td>
+                            <td>Extra</td>
+                            <td><a href="#">aarch64-linux-gnu-linux-api-headers</a></td>
+                            <td class="versao-antiga">7.0-1</td>
+                            <td>Cabeçalhos do kernel higienizados para uso no espaço do usuário (aarch64-linux-gnu)</td>
+                            <td>14/06/2026</td>
+                            <td>15/06/2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">aardvark-dns</a></td>
+                            <td>2.1.0-3</td>
+                            <td>Servidor DNS autoritativo para registros de contêiner A/AAAA</td>
+                            <td>10/08/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">abc</a></td>
+                            <td>0.1.0.02060511-1</td>
+                            <td>Sistema para Síntese de Lógica Sequencial e Verificação Formal</td>
+                            <td>19/06/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">abcmidi</a></td>
+                            <td>2026_10_09-1</td>
+                            <td>Ferramentas para arquivos ABC e MIDI</td>
+                            <td>10/10/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">abduco</a></td>
+                            <td>0,6-8</td>
+                            <td>Ferramenta para suporte a {at,de}tach de sessão que permite que um processo seja executado independentemente de seu terminal de controle.</td>
+                            <td>10/10/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>qualquer</td>
+                            <td>Extra</td>
+                            <td><a href="#">verificador de conformidade abi</a></td>
+                            <td>2.3+r24+g7c175c4-1</td>
+                            <td>Verifique a compatibilidade ABI entre as versões da biblioteca.</td>
+                            <td>11/01/2025</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>qualquer</td>
+                            <td>Extra</td>
+                            <td><a href="#">abi-dumper</a></td>
+                            <td>1.4-2</td>
+                            <td>Extrai a ABI de um objeto ELF contendo informações de depuração DWARF.</td>
+                            <td>16/03/2025</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">abiword</a></td>
+                            <td>3.0.8-2</td>
+                            <td>Processador de texto completo</td>
+                            <td>12/05/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>qualquer</td>
+                            <td>Extra</td>
+                            <td><a href="#">abletonlink</a></td>
+                            <td class="versao-antiga">3.1.2-5</td>
+                            <td>Sincroniza batida, andamento e fase musical em vários aplicativos.</td>
+                            <td>01/09/2026</td>
+                            <td>03/03/2026</td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">rapel-cpp</a></td>
+                            <td>20260817.0-2</td>
+                            <td>Coleção de código de biblioteca C++ projetada para complementar a biblioteca padrão C++.</td>
+                            <td>31/08/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>x86_64</td>
+                            <td>Extra</td>
+                            <td><a href="#">abuild</a></td>
+                            <td>3.18.0-2</td>
+                            <td>Ferramentas de construção Alpine</td>
+                            <td>22/11/2026</td>
+                            <td></td>
+                        </tr>
+
+                        <tr>
+                            <td>qualquer</td>
+                            <td>Extra</td>
+                            <td><a href="#">acelerador</a></td>
+                            <td>3.50.0-1</td>
+                            <td>Explorador interativo de acessibilidade em Python para o ambiente de trabalho GNOME.</td>
+                            <td>30/11/2026</td>
+                            <td></td>
+                        </tr>
+
+
+                    </tbody>
+                </table>
+
+            </div>
+            
+        </section>
+
+        <section class="informacoes-finais">
+
+            <p>Não encontrou o que procurava? Tente pesquisar novamente usando critérios diferentes ou tente pesquisar no <a href="#">AUR</a> para ver se o pacote está disponível lá.</p>
+
+            <p>Você está navegando no banco de dados de pacotes do Arch Linux. Aqui você encontra informações detalhadas sobre os pacotes localizados nos repositórios oficiais suportados.</p>
+
+        </section>
+
+    </main>
+    
+</body>
+</html>

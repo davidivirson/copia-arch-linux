@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arch Linux - Início</title>
+    <link rel="shortcut icon" href="imagens/Arch_Linux__Crystal__icon.svg.webp" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="logo">
+           <img src="./imagens/archlogo.svg" width="200">
+        </div>
+
+        <nav>
+            <a href="index.html" class="ativo">Início</a>
+            <a href="pacotes.html">Pacotes</a>
+            <a href="fóruns.html">Fóruns</a>
+            <a href="wiki.html">Wiki</a>
+            <a href="#">GitLab</a>
+            <a href="#">Segurança</a>
+            <a href="AUR.html">AUR</a>
+            <a href="#">Baixar</a>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <section class="conteudo">
+
+            <!-- APRESENTAÇÃO -->
+            <div class="apresentacao">
+                <h2>Uma distribuição simples e leve.</h2>
+
+                <p>Você chegou ao site do <strong>Arch Linux</strong>, uma distribuição Linux leve e flexível que busca manter a simplicidade.</p>
+
+                <p>Atualmente, dispomos de pacotes oficiais otimizados para a arquitetura x86-64. Complementamos nossos conjuntos de pacotes oficiais com um <a href="#">repositório de pacotes mantido pela comunidade</a>, que cresce em tamanho e qualidade a cada dia.</p>
+
+                <p>Nossa comunidade é forte, diversa e prestativa, e nos orgulhamos da variedade de habilidades e usos do Arch que dela derivam. Confira nossos <a href="#">fóruns</a> e <a href="#">listas de discussão</a> para começar a usar o Arch. Dê uma olhada também em nossa <a href="#">wiki</a> se quiser aprender mais sobre ele.</p>
+
+                <div class="saiba-mais">
+                    <a href="#">Saiba mais...</a>
+                </div>
+            </div>
+
+            <!-- NOTÍCIAS -->
+            <section class="noticias">
+
+                <div class="titulo-noticias">
+                    <h3>Últimas Notícias</h3>
+                    <span>▼</span>
+                </div>
+
+                <article>
+                    <div class="noticia-cabecalho">
+                        <a href="#">Atrasos na integração</a>
+                        <span>08/12/2026</span>
+                    </div>
+
+                    <p>A integração de novos usuários ao nosso GitLab tem sido lenta nos últimos meses, com muitas novas contas ainda presas no processo. Estamos trabalhando para resolver esse problema.</p>
+
+                    <p>Os problemas subjacentes são uma combinação complexa de questões sociais e técnicas. Sabemos que esta é uma situação frustrante, tanto para os usuários quanto para a equipe. A todos que estão enfrentando dificuldades neste processo: Lamentamos a demora. Pedimos a sua compreensão enquanto resolvemos a situação.</p>
+
+                    <p>
+                        Para obter mais detalhes, consulte <a href="#">este e-mail</a>.
+                    </p>
+                </article>
+
+                <article>
+                    <div class="noticia-cabecalho">
+                        <a href="#">Atualize para o PHP ≥ 8.5.12 e/ou PHP-legacy ≥ 8.3.36 para impedir a execução remota de código.</a>
+                        <span>21/10/2026</span>
+                    </div>
+
+                    <p>As versões do PHP anteriores a 8.5.12 e 8.3.36 são afetadas pelas vulnerabilidades CVE-2026-109618 e CVE-2026-109619, que permitem a execução remota de código.</p>
+
+                    <p>Para qualquer sistema que exponha publicamente uma aplicação PHP com o auxílio de uma versão anterior do PHP, recomendamos fortemente que os usuários atualizem esses sistemas para a versão mais recente disponível do PHP imediatamente.</p>
+
+                    <p>Edição: Para obter mais detalhes e instruções, consulte os avisos de segurança do Arch Linux ASA-202610-1 e ASA-202610-2 .</p>
+                </article>
+
+                <article>
+                    <div class="noticia-cabecalho">
+                        <a href="#"> Atualize para ca-certificates-mozilla ≥ 3.131.1-1 para evitar ataques man-in-the-middle.</a>
+                        <span>21/10/2026</span>
+                    </div>
+
+                    <p>Em 20/10/2026, foi revelado que vários certificados da Autoridade Certificadora Intermediária eMudhra foram comprometidos.</p>
+
+                    <p>Os certificados comprometidos foram removidos/invalidados com ca-certificates-mozilla ≥ 3.131.1-1.</p>
+
+                    <p>Sem uma atualização deste pacote de certificados central, os sistemas ficam vulneráveis ​​a ataques do tipo "homem no meio". Portanto, recomendamos fortemente que todos atualizem seus sistemas imediatamente.</p>
+                </article>
+                
+                <article>
+                    <div class="noticia-cabecalho">
+                        <a href="#"> Mkinitcpio >=42 requer intervenção manual para desbloqueio de dispositivos LUKS baseados em TPM2. </a>
+                        <span>22/09/2026</span>
+                    </div>
+
+                    <p>A partir da versão do pacote 42-1, o gancho systemd mkinitcpio agora inclui systemd-pcrosseparator.service(como pretendido pelo systemd v261 ).</p>
+
+                    <p>Isso afeta as medições dos valores de PCR 0-7e 9. 12-14Se você configurou o gancho do systemd e desbloqueou as partições LUKS, que dependem desses valores, será necessário reinserir o TPM2 em uso.</p>
+
+                    <p>Para obter orientações, consulte systemd-cryptenroll(1) ou o artigo da ArchWiki sobre systemd-cryptenroll ao usar valores fixados. Consulte systemd-pcrlock(8) ao depender de políticas personalizadas e um desativado systemd-pcrlock-make-policy.service.</p>
+
+                </article>
+
+            <article>
+                    <div class="noticia-cabecalho">
+                        <a href="#">O pacote virtualbox-ext-vnc versão >= 7.2.12-2 requer intervenção manual.</a>
+                        <span>22/09/2026</span>
+                    </div>
+
+                    <p>Anteriormente, instalávamos o conteúdo de uma forma que pacmannão detectava os arquivos (usando VBoxManage extpack install ...um script de instalação). Para minimizar problemas durante a atualização, você pode usar um dos seguintes métodos:</p>
+
+                    <ul class="lista-quadrado">
+                        <li>Desinstale virtualbox-ext-vncantes de atualizar o sistema e, em seguida, instale-o novamente.</li>
+                        <li>Execute VBoxManage extpack uninstall 'VNC'como root antes de atualizar o sistema.</li>
+                        <li>Instrua pacmanuma única vez a sobrescrever os arquivos existentes:</li>
+
+                    </ul>
+
+                    <p>pacman -Syu --overwrite '/usr/lib/virtualbox/ExtensionPacks/VNC/*'</p>
+            </article>
+
+            </section>
+            
+            <section class="noticias-antigas">
+                
+                <div class="lista-noticias">
+
+                    <div class="noticia-antiga">
+                        <strong>12/06/2026</strong>
+                        <a href="#">Incidente de pacotes maliciosos ativos no AUR</a>
+                    </div>
+
+                    <div class="noticia-antiga">
+                        <strong>04/06/2026</strong>
+                        <a href="#">Resultados da eleição do líder do Arch Linux 2026</a>
+                    </div>
+
+                    <div class="noticia-antiga">
+                        <strong>25/05/2026</strong>
+                        <a href="#">Alterações significativas para todos os usuários do `varnish`, que agora se chama `vinyl-cache`.</a>
+                    </div>
+
+                    <div class="noticia-antiga">
+                        <strong>07/04/2026</strong>
+                        <a href="#">A atualização do kea >= 1:3.0.3-6 requer intervenção manual.</a>
+                    </div>
+
+                    <div class="noticia-antiga">
+                        <strong>05/04/2026</strong>
+                        <a href="#">O iptables agora usa por padrão o backend nft.</a>
+                    </div>
+
+                    <div class="noticia-antiga">
+                        <strong>2025-12-20</strong>
+                        <a href="#">O driver da NVIDIA 590 deixa de oferecer suporte a Pascal e versões anteriores; os pacotes principais passam a usar Open Kernel Modules.</a>
+                    </div>
+
+                    <div class="noticia-antiga">
+                        <strong>11/12/2025</strong>
+                        <a href="#">Os pacotes .NET podem exigir intervenção manual.</a>
+                    </div>
+
+                    <div class="noticia-antiga">
+                        <strong>06/11/2025</strong>
+                        <a href="#">A atualização do Waydroid >= 1.5.4-3 pode exigir intervenção manual.</a>
+                    </div>
+
+                    <div class="noticia-antiga">
+                        <strong>31/10/2025</strong>
+                        <a href="#">Pombal >= 2,4 requer intervenção manual</a>
+                    </div>
+
+                    <div class="noticia-antiga">
+                        <strong>21/08/2025</strong>
+                        <a href="#">Interrupções recentes de serviço</a>
+                    </div>
+                </div>
+            </section>
+             
+        </section>
+
+        <!-- BARRA LATERAL -->
+        <aside>
+
+            <div class="pesquisa">
+                <label for="busca">Pesquisa de Pacotes:</label>
+                <input type="text" id="busca">
+            </div>
+
+            <div class="atualizacoes">
+                <h3>Atualizações recentes <a href="#">( mais )</a></h3>
+
+                <ul>
+                    <li><span>xmonad-utils 0.1.3.3-425</span><a href="#">x86_64</a></li>
+                    <li><span>xmonad-extras 0.17.3-127</span><a href="#">x86_64</a></li>
+                    <li><span>xmonad-dbus 0.1.0.2-358</span><a href="#">x86_64</a></li>
+                    <li><span>xmonad-contrib 0.18.2-47</span><a href="#">x86_64</a></li>
+                    <li><span>xmonad 0.18.1-50</span><a href="#">x86_64</a></li>
+                    <li><span>xmob ar 0.51.1-89</span><a href="#">x86_64</a></li>
+                    <li><span>uusi 0.4.4.0-92</span><a href="#">x86_64</a></li>
+                    <li><span>tamarin-prover 1.12.0-215</span><a href="#">x86_64</a></li>
+                    <li><span>taffybar 7.4.4-64</span><a href="#">x86_64</a></li>
+                    <li><span>stylish-haskell 0.14.5.0-108</span><a href="#">x86_64</a></li>
+                    <li><span>pihla 3.1.1-23</span><a href="#">x86_64</a></li>
+                    <li><span>shellcheck 0.12.0-5</span><a href="#">x86_64</a></li>
+                    <li><span>postgrest 10.2.0-2</span><a href="#">x86_64</a></li>
+                    <li><span>pandoc-plot 1.9.2-134</span><a href="#">x86_64</a></li>
+                    <li><span>pandoc-crossref 0.3.20-86</span><a href="#">x86_64</a></li>
+                </ul>
+            </div>
+
+            <div class="links-laterais">
+                <h3>Documentação</h3>
+                <a href="#">Wiki</a>
+                <a href="#">Páginas de Manual</a>
+                <a href="#">Guia de Instalação</a>
+
+                <h3>Comunidade</h3>
+                <a href="#">Listas de e-mail</a>
+                <a href="#">Canais IRC</a>
+                <a href="#">Arco Planetário</a>
+                <a href="#">Comunidades Internacionais</a>
+
+                <h3>Suporte</h3>
+                <a href="#">Doar</a>
+                <a href="#">Camisetas via Freewear</a>
+                <a href="#">Camisetas via HELLOTUX</a>
+
+                <h3>Ferramentas</h3>
+                <a href="#">Atualizador de lista de espelhos</a>
+                <a href="#">Lista de espelhos</a>
+                <a href="#">Status do espelho</a>
+
+                <h3>Desenvolvimento</h3>
+                <a href="#">Envolvendo-se</a>
+                <a href="#">Blog de Desenvolvimento</a>
+                <a href="#">Projetos no Git</a>
+                <a href="#">Solicitação de comentários</a>
+                <a href="#">Grupos de Pacotes</a>
+                <a href="#">Listas de Tarefas</a>
+                <a href="#">Lista de versões ISO</a>
+                <a href="#">Visualizações</a>
+                <a href="#">Relatórios de diferenças</a>
+
+                <h3>Pessoas</h3>
+                <a href="#">Desenvolvedores</a>
+                <a href="#">Mantenedores de Pacotes</a>
+                <a href="#">Equipe de Suporte</a>
+                <a href="#">Desenvolvedores Associados</a>
+                <a href="#">Bolsistas Mantenedores de Pacotes</a>
+                <a href="#">Bolsistas da Equipe de Suporte</a>
+                <a href="#">Assinatura de Chaves Mestras</a>
+
+                <h3>Mais recursos</h3>
+                <a href="#">Cobertura da Imprensa</a>
+                <a href="#">Logotipos e ilustrações</a>
+                <a href="#">Arquivos de notícias</a>
+                <a href="#">Feeds RSS</a>
+
+                <img src="./imagens/click_and_pledge.png">
+                <img src="./imagens/hetzner_logo.png">
+                <img src="./imagens/icons8_logo.png">
+            </div>
+
+        </aside>
+
+    </main>
+
+</body>
+</html>
